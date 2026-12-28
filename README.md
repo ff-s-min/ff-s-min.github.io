@@ -1,1 +1,3 @@
-# ff-s-min.github.io
+# Seungmin Lee
+
+Personal homepage: https://ff-s-min.github.io
